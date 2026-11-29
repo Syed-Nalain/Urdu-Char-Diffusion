@@ -2,7 +2,7 @@
 
 A **class-conditional DDPM** that writes a requested Urdu character in new handwriting, starting from pure noise.
 The noise schedule, forward process, `L_simple` training loop and ancestral sampler are written by hand;
-only the U-Net *architecture* comes from `diffusers.UNet2DModel` (random init, **no** diffusers scheduler or pipeline).
+only the U-Net *architecture* comes from `diffusers.UNet2DModel` (random init, **no** diffusers scheduler or pipeline)
 
 | | |
 |---|---|
