@@ -1,0 +1,6 @@
+torch
+diffusers
+numpy
+matplotlib
+pillow
+gradio
